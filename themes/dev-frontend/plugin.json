@@ -1,0 +1,12 @@
+{
+  "name": "dev-frontend",
+  "displayName": "Dev — Frontend, Design & UI/UX",
+  "version": "1.0.0",
+  "disabled": true,
+  "description": "Sistema de design e UI/UX (Astryx, Taste, Transitions, React Bits, DESIGN.md), auditoria estática impeccable, Finish Gate PASS/HOLD e simulação CRO por persona.",
+  "suggestedPrompts": [
+    "Extrair DESIGN.md e SITE.md do projeto frontend atual e propor ajustes visuais",
+    "Rodar auditoria estática impeccable e Finish Gate PASS/HOLD nas telas",
+    "Executar simulação CRO dobra por dobra (Persona Walkthrough) na landing page"
+  ]
+}

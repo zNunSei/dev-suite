@@ -1,0 +1,12 @@
+{
+  "name": "dev-seguranca-dados",
+  "displayName": "Dev — Segurança, Proteção de Dados & QA",
+  "version": "1.0.0",
+  "disabled": true,
+  "description": "Auditoria de vulnerabilidades (security-audit), proteção proativa de software e dados/LGPD por design (criptografia, segredos, PII, API/performance) e engenharia reversa (REA).",
+  "suggestedPrompts": [
+    "Executar auditoria de segurança (security-audit) no repositório atual",
+    "Revisar proteção de dados, LGPD, criptografia e higiene de segredos no projeto",
+    "Validar contratos de API (401/403/429), P95 e orçamento de Core Web Vitals"
+  ]
+}

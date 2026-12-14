@@ -1,0 +1,13 @@
+{
+  "name": "dev-arquitetura",
+  "displayName": "Dev — Arquitetura, Rust & Banco de Dados",
+  "version": "1.0.0",
+  "disabled": true,
+  "description": "Grafo AST e arquitetura (code-graph, Archaeologist, Onboarding, Workflows), engenharia Rust/Windows, otimização de banco de dados, migrações zero-downtime e SRE.",
+  "suggestedPrompts": [
+    "Construir o grafo de dependências AST do projeto atual e listar god nodes",
+    "Auditar drift histórico entre sessões de IA (Codebase Archaeologist)",
+    "Rodar diagnóstico Rust (check, clippy e testes) com saída comprimida via RTK",
+    "Revisar índices SQL, plano de migração expand-and-contract e SLOs/backups"
+  ]
+}
