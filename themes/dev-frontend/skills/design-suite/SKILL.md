@@ -86,7 +86,7 @@ C:\Agentes\tools\bin\impeccable\impeccable.exe detect <arquivo_ou_pasta> --json
 ## 3. Integração automática (Handoffs)
 - **Refino de especificação a cota zero**: acionar `llm-router` (`extract_design_md.py --enhance-prompt`) antes de gerar interfaces complexas.
 - **Implementação limpa**: aplicar `code-minimalist` para gerar apenas o menor diff funcional sem dependências supérfluas.
-- **Desktop Rust (`egui`)**: em apps Windows nativos, combinar com `rust-engineer` (`references/egui-windows-desktop.md`).
-- **Animações e walkthroughs de UI**: enviar `DESIGN.md` + capturas para `video-director` (`references/ui-walkthrough-remotion.md`).
+- **Desktop Rust (`egui`)**: em apps Windows nativos, combinar com `rust-engineer` (`rust-engineer/references/egui-windows-desktop.md`).
+- **Animações e walkthroughs de UI**: enviar `DESIGN.md` + capturas para `video-director` (`video-director/references/ui-walkthrough-remotion.md`).
 - **Entrega de snapshots**: arquivar snapshots HTML/PNG de revisão no Google Drive via `gdrive`.
 - **Fechamento**: validar build/testes e versionar via `git-hygiene`.
