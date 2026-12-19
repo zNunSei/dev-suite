@@ -59,6 +59,8 @@ The definitive frontend design and animation intelligence for web, mobile, and d
 ### E. Design Systems & Interaction Integrity (`ui-ux-pro-max`)
 - **Accessibility**: Minimum 4.5:1 text contrast (WCAG 2.2 AA), touch targets 44×44px, `prefers-reduced-motion`.
 - **Click-Path Audit**: 4-state lifecycle (`Idle` → `Loading` → `Success/Error` → `Settled`) and double-submit prevention.
+- **Transparent / Glassmorphism Themes**: Never stack two heavy `rgba(...)` backgrounds (panel + card multiply opacity); keep base `transparent`, use distinct neutral charcoal tints (e.g. `rgba(20, 20, 22, 0.24)` panel vs `rgba(14, 14, 16, 0.34)` card) so Zen Browser / Windows Acrylic never look washed-out gray or bluish. Always isolate floating overlays (`[role="menu"]`, `[role="listbox"]`, `[data-vaul-drawer]`, `[data-floating-surface]`, `nav.fixed`) with higher opacity (`~0.82–0.86`) so text underneath never bleeds through. Never put `role="dialog"` styling on full-screen backdrops when targeting cards (`data-floating-surface`).
+- **Mobile Scroll Containers**: Never pair `min-h-screen overflow-hidden` on an outer shell with `flex-1 overflow-y-auto` inside; always bound height (`h-screen h-[100dvh]`) and pass `min-h-0` down the flex chain so vertical scrolling works on mobile.
 
 ### F. Gemini 4 Frontend Discipline (`google-gemini/demolab`)
 - **Typography & Layout Limits**: At most 2 font families (`tabular-nums` instead of a 3rd mono font), at most 3 body size steps, zero `<13px` text above the fold, and direct live-content opening for dashboards/tools.
