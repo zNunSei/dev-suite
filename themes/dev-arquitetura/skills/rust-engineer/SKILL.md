@@ -24,6 +24,7 @@ Assists with idiomatic Rust architecture, compiler/borrow-checker diagnostics, t
 
 - **Architecture and error patterns**: [architecture-patterns.md](references/architecture-patterns.md)
 - **Windows `eframe`/`egui` desktop & sync**: [egui-windows-desktop.md](references/egui-windows-desktop.md)
+- **Tauri v2 Windows desktop, ACL & native dialogs**: [tauri-v2-windows-desktop.md](references/tauri-v2-windows-desktop.md)
 - **Testing, property tests and E2E**: [testing-and-benchmarking.md](references/testing-and-benchmarking.md)
 - **Incremental migration & spec-driven CLIs (Rust Anything CLI)**: [rust-anything.md](references/rust-anything.md)
 

@@ -47,7 +47,8 @@ The definitive frontend design and animation intelligence for web, mobile, and d
   }
   ```
 - **43+ Transition Patterns**: Modals, dropdowns, sliding tabs, skeleton loaders, error shakes, and reveals.
-- Full guide: [`references/transitions-tokens.md`](references/transitions-tokens.md).
+- **Mobile Gestures & Haptics**: Conflict-free touch hierarchy (swipe-actions vs edge-swipe vs pull-to-refresh), `vaul` responsive bottom sheets, `MotionConfig reducedMotion="user"`, and safe `navigator.vibrate` patterns.
+- Full guides: [`references/transitions-tokens.md`](references/transitions-tokens.md) and [`references/mobile-gestures-and-haptics.md`](references/mobile-gestures-and-haptics.md).
 
 ### D. Interactive Components & Animations (`react-bits`)
 - **Text Animations**: `BlurText`, `DecryptedText`, `CountUp`, `CircularText`, `EchoText`.
