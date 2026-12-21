@@ -74,6 +74,8 @@ The definitive frontend design and animation intelligence for web, mobile, and d
 ### H. Static UI Code Audit (`ui-code-audit` + `impeccable`)
 - **Deterministic Slop Detector**: Run `impeccable.exe detect` (62 rules, zero LLM) before manual `rg` inspection, classify findings into `Floor` (blocking), `Reflex` (needs justification), and `Finish` (optional polish), apply the 4-question Product Lens + `PASS`/`HOLD` Finish Gate in [`references/ui-code-audit.md`](references/ui-code-audit.md), and use [`references/impeccable-vocabulary.md`](references/impeccable-vocabulary.md) for surgical refinement (`critique`, `audit`, `polish`, `bolder`, `quieter`, `harden`).
 - **Source-Level Review**: Audit React/CSS/Tailwind and Rust `egui` UI code via `rg` + line-anchored findings (`path:line`, What/Why/Fix) to catch hidden states and accessibility regressions beyond screenshots.
+- **React Performance & Composition**: Eliminate waterfalls, manage bundle size, derive state cleanly, and prefer composable APIs over boolean prop explosion via [`references/react-performance-and-composition.md`](references/react-performance-and-composition.md).
+- **Technical Diagram Design**: Structure readable Mermaid/SVG/Excalidraw diagrams and flowcharts via [`references/diagram-design.md`](references/diagram-design.md).
 - **CRO & Persona Walkthrough**: For landing pages or conversion flows, run the dual-voice walkthrough (lay inner monologue + LIFT/Cialdini/Fogg analysis) in [`references/persona-walkthrough.md`](references/persona-walkthrough.md).
 
 ## 2. Fast Search & Extraction Tools

@@ -16,6 +16,7 @@ Consulte apenas o módulo necessário para a tarefa atual:
 1. Otimização SQL, migrações seguras e backup/recovery: [`references/database-and-migrations.md`](references/database-and-migrations.md).
 2. SLOs, observabilidade, rollouts e incidentes: [`references/sre-and-incidents.md`](references/sre-and-incidents.md).
 3. Supabase RLS comercial, anti-escalação e automação (`pg_net`/`pg_cron`/Vault): [`references/supabase-automation-and-rls.md`](references/supabase-automation-and-rls.md).
+4. Supabase e Postgres performance, índices, Supavisor pooling e Edge Functions: [`references/supabase-postgres-best-practices.md`](references/supabase-postgres-best-practices.md).
 
 ## Regras essenciais
 
