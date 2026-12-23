@@ -3,6 +3,7 @@
   "displayName": "Dev — Segurança, Proteção de Dados & QA",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Auditoria de vulnerabilidades (security-audit), proteção proativa de software e dados/LGPD por design (criptografia, segredos, PII, API/performance) e engenharia reversa (REA).",
   "suggestedPrompts": [
     "Executar auditoria de segurança (security-audit) no repositório atual",

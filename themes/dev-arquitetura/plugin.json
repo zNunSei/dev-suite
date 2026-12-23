@@ -3,6 +3,7 @@
   "displayName": "Dev — Arquitetura, Rust & Banco de Dados",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Grafo AST e arquitetura (code-graph, Archaeologist, Onboarding, Workflows), engenharia Rust/Windows, otimização de banco de dados, migrações zero-downtime e SRE.",
   "suggestedPrompts": [
     "Construir o grafo de dependências AST do projeto atual e listar god nodes",

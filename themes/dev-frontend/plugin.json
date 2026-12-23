@@ -3,6 +3,7 @@
   "displayName": "Dev — Frontend, Design & UI/UX",
   "version": "1.0.0",
   "disabled": true,
+  "logo": "assets/logo.svg",
   "description": "Sistema de design e UI/UX (Astryx, Taste, Transitions, React Bits, DESIGN.md), auditoria estática impeccable, Finish Gate PASS/HOLD e simulação CRO por persona.",
   "suggestedPrompts": [
     "Extrair DESIGN.md e SITE.md do projeto frontend atual e propor ajustes visuais",

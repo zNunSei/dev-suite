@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Dev Arquitetura Rust DB plugin logo">
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#181a1f" stroke="#c8cdd6" stroke-width="2.5"/>
+  <!-- Architecture edges -->
+  <g stroke="#818cf8" stroke-width="2.8" stroke-linecap="round">
+    <line x1="42" y1="42" x2="64" y2="62"/>
+    <line x1="86" y1="42" x2="64" y2="62"/>
+    <line x1="64" y1="62" x2="64" y2="82"/>
+  </g>
+  <!-- Top AST / service nodes -->
+  <polygon points="42,28 54,35 54,49 42,56 30,49 30,35" fill="#f97316" stroke="#ffedd5" stroke-width="2"/>
+  <polygon points="86,28 98,35 98,49 86,56 74,49 74,35" fill="#6366f1" stroke="#e0e7ff" stroke-width="2"/>
+  <!-- Center bus -->
+  <circle cx="64" cy="62" r="7" fill="#f8fafc" stroke="#818cf8" stroke-width="2.6"/>
+  <!-- Database cylinder -->
+  <path d="M44 82 V94 C44 98 53 101 64 101 C75 101 84 98 84 94 V82" fill="#312e81" stroke="#a5b4fc" stroke-width="2.4"/>
+  <ellipse cx="64" cy="82" rx="20" ry="6.5" fill="#4f46e5" stroke="#c7d2fe" stroke-width="2.4"/>
+</svg>
